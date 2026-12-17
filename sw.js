@@ -1,4 +1,4 @@
-const CACHE_NAME = "quiet-scribe-shell-v4";
+const CACHE_NAME = "quiet-scribe-shell-v5";
 const CACHE_PREFIX = "quiet-scribe-shell-";
 const SHELL = [
   "/",
@@ -7,7 +7,7 @@ const SHELL = [
   "/icon.svg",
   "/icon-192.png",
   "/icon-512.png",
-  "/assets/css/sunshine-upgrade.css?v=1",
+  "/assets/css/sunshine-upgrade.css?v=2",
   "/assets/js/sunshine-upgrade.js?v=1"
 ];
 

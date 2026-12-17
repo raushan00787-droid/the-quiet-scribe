@@ -4301,7 +4301,7 @@ For him, the absurd was not an ending. It was the moment we begin to live withou
     <h1>Enter the Quiet</h1>
 
     <p class="subtitle">
-        Choose how you wish to enter.
+        Sign in with the Google account you use for your Quiet Scribe ID on AURELIS, or continue as a guest.
     </p>
 
     <div class="entry-actions">
@@ -4312,7 +4312,7 @@ For him, the absurd was not an ending. It was the moment we begin to live withou
         </button>
 
         <p class="entry-note">
-            You can enter without creating an account.
+            Guest mode keeps browsing open. Your Quiet Scribe ID unlocks the connected AURELIS personal features.
         </p>
     </div>
 
@@ -5883,7 +5883,7 @@ function loadQuietProfile(){
     if(nameElement)nameElement.textContent=name;
     if(nameInput)nameInput.value=name==="Guest"?"":name;
     if(metaElement){
-        metaElement.textContent=(mode==="google"?((profile&&profile.email)||"Google account"):"Guest")+(use?" · "+use:"");
+        metaElement.textContent=(mode==="google"?"Quiet Scribe ID · "+((profile&&profile.email)||"Connected"):"Guest")+(use?" · "+use:"");
     }
     if(avatar){
         if(src){
@@ -5897,11 +5897,11 @@ function loadQuietProfile(){
         }
     }
     if(placeholder)placeholder.style.display=src?"none":"flex";
-    if(accountStatus)accountStatus.textContent=mode==="google"?"Connected with Google":"You're browsing as a guest";
+    if(accountStatus)accountStatus.textContent=mode==="google"?"Quiet Scribe ID connected":"You're browsing as a guest";
     if(accountNote){
         accountNote.textContent=mode==="google"
-            ?"Your Google identity is active here. Your writing and preferences are still stored in this browser."
-            :"You can continue as a guest or sign in with Google. Your current local preferences will stay on this device.";
+            ?"Your Quiet Scribe ID uses this Google identity. Use the same account in AURELIS. Your profile and writing remain stored in this browser."
+            :"You can continue as a guest. Sign in with the same Google account to use your Quiet Scribe ID on AURELIS.";
     }
     if(googleButton){
         googleButton.style.display=mode==="guest"?"flex":"none";

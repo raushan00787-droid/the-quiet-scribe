@@ -613,3 +613,73 @@ body.theme-sunshine .qs-aurelis-copy .reading-card-link {
   .qs-confetti-piece { display: none !important; }
   .qs-sunshine-toast { animation: none !important; opacity: 1; transform: translate(-50%,0); }
 }
+
+
+/* CHAT LETTER VISIBILITY PASS · Strong contrast + clean reading type */
+body.theme-sunshine #chat.active .message,
+body.theme-sunshine #chat.active .message * {
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body.theme-sunshine #chat.active .message {
+  font-size: 16.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.82 !important;
+  letter-spacing: .005em !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+body.theme-sunshine #chat.active .message.scribe {
+  color: #263f35 !important;
+  background: linear-gradient(145deg, #ffffff 0%, #f0fbf2 58%, #e5f5ec 100%) !important;
+  border: 1px solid #c7e4d0 !important;
+  border-radius: 18px 18px 18px 5px !important;
+  padding: 17px 20px !important;
+  box-shadow: 0 8px 24px rgba(63, 116, 80, .09), inset 0 1px 0 rgba(255,255,255,.95) !important;
+}
+
+body.theme-sunshine #chat.active .message.user {
+  color: #523b27 !important;
+  background: linear-gradient(145deg, #fff3d9 0%, #ffe9c8 62%, #ffdfc4 100%) !important;
+  border: 1px solid #edcf9f !important;
+  border-radius: 18px 18px 5px 18px !important;
+  padding: 17px 20px !important;
+  box-shadow: 0 8px 24px rgba(163, 119, 54, .10), inset 0 1px 0 rgba(255,255,255,.78) !important;
+}
+
+body.theme-sunshine #chat.active .message.scribe .retry-message-button {
+  color: #355647 !important;
+  background: #f7fff8 !important;
+  border-color: #c7e4d0 !important;
+}
+
+body.theme-sunshine #chat.active .message.user .retry-message-button {
+  color: #694b2e !important;
+  background: #fff8ed !important;
+  border-color: #edcf9f !important;
+}
+
+body.theme-sunshine #chat.active .chat-input,
+body.theme-sunshine #chat.active .chat-input::placeholder {
+  color: #40564c !important;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif !important;
+}
+
+body.theme-sunshine #chat.active .chat-input::placeholder {
+  color: #82948a !important;
+}
+
+@media (max-width: 700px) {
+  body.theme-sunshine #chat.active .message {
+    max-width: 94% !important;
+    font-size: 16px !important;
+    line-height: 1.78 !important;
+  }
+  body.theme-sunshine #chat.active .message.scribe,
+  body.theme-sunshine #chat.active .message.user {
+    padding: 14px 15px !important;
+  }
+}

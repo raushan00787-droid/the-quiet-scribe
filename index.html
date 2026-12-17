@@ -6,7 +6,7 @@
 
 <title>The Quiet Scribe</title>
 <meta name="description" content="A quiet place for thoughts that have nowhere else to go. Write, think, read, and speak freely.">
-<meta name="theme-color" content="#0a0a0f">
+<meta name="theme-color" content="#fff8eb">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Quiet Scribe">
 <meta property="og:description" content="A quiet place for thoughts that have nowhere else to go.">
@@ -3563,6 +3563,7 @@ button:disabled { cursor:not-allowed; opacity:.5; transform:none; }
       #qs-pwa-update, #qs-network-status { scroll-behavior: auto; }
     }
   </style>
+<link rel="stylesheet" href="assets/css/sunshine-upgrade.css?v=1">
 </head>
 
 
@@ -4018,6 +4019,7 @@ button:disabled { cursor:not-allowed; opacity:.5; transform:none; }
 <!-- ============================= -->
 
 <section id="welcome" class="screen active">
+    <div class="qs-sunshine-banner"><span class="qs-sunshine-emoji" aria-hidden="true">☀️</span><span>A brighter little corner for curious minds</span></div>
     <div class="qs-home-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
     <p class="qs-eyebrow">A PLACE TO RETURN TO</p>
     <h1>The Quiet Scribe</h1>
@@ -4340,6 +4342,7 @@ For him, the absurd was not an ending. It was the moment we begin to live withou
             <button type="button" class="theme-choice" data-theme="midnight" onclick="selectQuietTheme('midnight')">🌌<br>Midnight</button>
             <button type="button" class="theme-choice" data-theme="rain" onclick="selectQuietTheme('rain')">🌧️<br>Rain</button>
             <button type="button" class="theme-choice" data-theme="paper" onclick="selectQuietTheme('paper')">📜<br>Paper</button>
+            <button type="button" class="theme-choice" data-theme="sunshine" onclick="selectQuietTheme('sunshine')">☀️<br>Sunshine</button>
         </div>
 
         <span class="setup-label">What will you mostly use the Quiet for?</span>
@@ -4399,7 +4402,7 @@ For him, the absurd was not an ending. It was the moment we begin to live withou
 <div class="settings-shell">
 <div class="settings-top"><div><div class="settings-eyebrow">The Quiet · Settings</div><h1>Quiet Settings</h1><p class="subtitle">Shape the room. Decide what Scribe carries with you.</p></div><button class="settings-back" onclick="showScreen('purpose')">← Back</button></div>
 <div class="settings-card"><h2 class="settings-section-title"><span class="settings-icon">🧠</span>Scribe's Memory</h2><p class="settings-description">Things you leave behind for Scribe to remember across conversations on this device.</p><div class="memory-add-row"><textarea id="memoryInput" class="memory-input" placeholder="Example: Remember that I’m working on The Quiet Scribe and I prefer dark, rainy visuals."></textarea><button class="memory-save" onclick="saveMemoryFromSettings()">Save Memory</button></div><div id="memoryList" class="memory-list"></div><p class="settings-note">Memory is stored locally in this browser. Don’t save passwords, private keys, or sensitive secrets.</p></div>
-<div class="settings-card"><h2 class="settings-section-title"><span class="settings-icon">🎨</span>Appearance</h2><p class="settings-description">Choose the atmosphere you want when you enter the Quiet.</p><div class="settings-choice-grid"><button class="settings-choice" data-setting-theme="midnight" onclick="selectQuietTheme('midnight');loadQuietSettings()"><span>🌑 Midnight</span><small>Classic deep-night room.</small></button><button class="settings-choice" data-setting-theme="rain" onclick="selectQuietTheme('rain');loadQuietSettings()"><span>🌧️ Rain</span><small>Cool rainy evening mood.</small></button><button class="settings-choice" data-setting-theme="paper" onclick="selectQuietTheme('paper');loadQuietSettings()"><span>📜 Paper</span><small>Warmer literary room.</small></button></div></div>
+<div class="settings-card"><h2 class="settings-section-title"><span class="settings-icon">🎨</span>Appearance</h2><p class="settings-description">Choose the atmosphere you want when you enter the Quiet.</p><div class="settings-choice-grid"><button class="settings-choice" data-setting-theme="midnight" onclick="selectQuietTheme('midnight');loadQuietSettings()"><span>🌑 Midnight</span><small>Classic deep-night room.</small></button><button class="settings-choice" data-setting-theme="rain" onclick="selectQuietTheme('rain');loadQuietSettings()"><span>🌧️ Rain</span><small>Cool rainy evening mood.</small></button><button class="settings-choice" data-setting-theme="paper" onclick="selectQuietTheme('paper');loadQuietSettings()"><span>📜 Paper</span><small>Warmer literary room.</small></button><button class="settings-choice" data-setting-theme="sunshine" onclick="selectQuietTheme('sunshine');loadQuietSettings()"><span>☀️ Sunshine</span><small>Bright, warm and cheerful.</small></button></div></div>
 <div class="settings-card"><h2 class="settings-section-title"><span class="settings-icon">🕯️</span>Conversation</h2><p class="settings-description">These preferences shape how Scribe speaks with you.</p><div class="settings-choice-grid"><button class="settings-choice" data-setting-tone="quiet" onclick="selectQuietTone('quiet');loadQuietSettings()"><span>Quiet and concise</span><small>Simple unless depth is needed.</small></button><button class="settings-choice" data-setting-tone="deep" onclick="selectQuietTone('deep');loadQuietSettings()"><span>Deep and thoughtful</span><small>More space for ideas.</small></button><button class="settings-choice" data-setting-tone="balanced" onclick="selectQuietTone('balanced');loadQuietSettings()"><span>A balance of both</span><small>Adapts with the conversation.</small></button></div><div class="settings-row"><div><strong>🌙 DND Mode</strong><small>Dim the Quiet when you want less visual noise.</small></div><button id="settingsDndButton" class="settings-toggle" onclick="toggleDNDMode();loadQuietSettings()">DND: OFF</button></div><div class="settings-row"><div><strong>🧠 Philosopher Mode</strong><small>Pushes the conversation toward analysis and questioning.</small></div><button id="settingsPhilosopherButton" class="settings-toggle" onclick="togglePhilosopherMode();loadQuietSettings()">Philosopher: OFF</button></div></div>
 <div class="settings-card"><h2 class="settings-section-title"><span class="settings-icon">💾</span>Storage & Privacy</h2><p class="settings-description">Everything here currently lives in browser storage.</p><div class="settings-actions"><button onclick="exportQuietData()">↥ Export My Quiet Data</button><button onclick="clearQuietMemories()" class="settings-danger">Forget All Memories</button><button onclick="clearQuietConversations()" class="settings-danger">Clear Saved Conversations</button></div></div>
 <div class="settings-card"><h2 class="settings-section-title"><span class="settings-icon">👤</span>Your Profile</h2><p class="settings-description">Personalization stays separate from the memory vault.</p><button onclick="openQuietProfile()">Open Your Quiet</button></div>
@@ -4417,6 +4420,21 @@ For him, the absurd was not an ending. It was the moment we begin to live withou
         You don't have to know exactly why.
     </p>
 
+    <div class="qs-sunshine-desk" id="qs-sunshine-desk">
+        <div class="qs-sunshine-meta"><span>☀ Daily Spark</span><span id="qs-mood-status" aria-live="polite">Sunshine mode · your writing space is ready.</span></div>
+        <h2>Leave a little room for joy.</h2>
+        <p>Pick the feeling you want to carry into this moment, then take a tiny spark and turn it into words.</p>
+        <div class="qs-mood-row" aria-label="Choose your mood">
+            <button type="button" class="qs-mood-chip" data-qs-mood="joyful" aria-pressed="true" onclick="setQuietMood('joyful')">☀️ Joyful</button>
+            <button type="button" class="qs-mood-chip" data-qs-mood="fresh" aria-pressed="false" onclick="setQuietMood('fresh')">🌿 Fresh</button>
+            <button type="button" class="qs-mood-chip" data-qs-mood="curious" aria-pressed="false" onclick="setQuietMood('curious')">✨ Curious</button>
+        </div>
+        <div class="qs-spark-box">
+            <div class="qs-spark-copy"><span class="qs-spark-label">A little prompt for today</span><p id="qs-spark-prompt" aria-live="polite"></p></div>
+            <div class="qs-spark-actions"><button type="button" onclick="nextSunshineSpark()">Another spark ↻</button><button type="button" class="qs-spark-write" onclick="openSunshineWriting()">Write this ✍</button></div>
+        </div>
+        <p class="qs-spark-status">No streaks. No pressure. Just a small reason to begin.</p>
+    </div>
     <div class="qs-room-grid" aria-label="Choose a room">
         <button class="qs-room-card qs-room-write" onclick="showScreen('writer')"><span class="qs-room-icon" aria-hidden="true">✍</span><span class="qs-room-title">Writer's Room</span><span class="qs-room-description">Give the words somewhere to land.</span><span class="qs-room-arrow" aria-hidden="true">↗</span></button>
         <button class="qs-room-card qs-room-think" onclick="showScreen('think')"><span class="qs-room-icon" aria-hidden="true">☾</span><span class="qs-room-title">Thinker's Room</span><span class="qs-room-description">Follow a thought without rushing it.</span><span class="qs-room-arrow" aria-hidden="true">↗</span></button>
@@ -9116,6 +9134,7 @@ loadSavedWritings();
 </script>
 
 <script src="assets/js/animation-controller.js"></script>
+<script src="assets/js/sunshine-upgrade.js?v=1"></script>
 
   <!-- quiet-scribe-pwa-sw -->
   <script>
